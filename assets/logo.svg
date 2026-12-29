@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Delusional Projects</title>
+  <desc id="desc">An impossible-looking staircase climbing toward a four-point star.</desc>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="#181624"/>
+  <path d="M48 187H92V145H136V103H179" fill="none" stroke="#7465C7" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 7)"/>
+  <path d="M48 187H92V145H136V103H179" fill="none" stroke="#F3EFFC" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M195 35C199 54 205 60 224 64C205 68 199 75 195 94C191 75 184 68 165 64C184 60 191 54 195 35Z" fill="#D9FF70"/>
+  <circle cx="153" cy="48" r="4" fill="#D9FF70"/>
+</svg>
