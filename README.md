@@ -22,14 +22,15 @@ It's not another list of AI tools, chatbots, or prompt collections. It's a list 
 
 ## What qualifies?
 
-A project doesn't need millions of users, a business model, or a perfect implementation. It should be interesting for at least one of these reasons:
+A project doesn't need millions of users, a business model, or a perfect implementation. AI must have played a meaningful role in building it, and it should stand out for at least one of these reasons:
 
 - **Ambitious:** Something you would normally expect a much larger team to build.
 - **Unconventional:** A genuinely unusual approach to a problem, or a combination of ideas that don't normally belong together.
 - **Experimental:** An interesting answer to "what if we actually built this?"
-- **AI-assisted:** AI made a meaningful contribution to bringing the idea to life.
 
 There should be something real to explore: a repository, a working demo, or a public build log. An idea alone isn't enough.
+
+The scope is deliberately broad: operating systems, robotics, hardware, virtual worlds, game engines, experimental interfaces, simulations, developer tools, and anything else that pushes the boundaries of what an individual or small team can build.
 
 ## Projects
 
