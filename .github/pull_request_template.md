@@ -14,5 +14,5 @@
 
 - [ ] This project is not already listed.
 - [ ] It has a public repository, demo, or build log.
-- [ ] I followed the [contribution guidelines](../CONTRIBUTING.md).
+- [ ] I followed the [contribution guidelines](https://github.com/milewski/awesome-delusional-projects/blob/main/CONTRIBUTING.md).
 - [ ] The description is concise and factual.
