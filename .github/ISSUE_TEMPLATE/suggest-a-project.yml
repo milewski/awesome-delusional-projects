@@ -1,0 +1,54 @@
+name: Suggest a project
+description: Found or built something that belongs on the list?
+title: "[Project] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      placeholder: What is it called?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Project link
+      description: Repository, website, working demo, or public build log.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: A short, factual description of the project.
+    validations:
+      required: true
+  - type: textarea
+    id: ambitious
+    attributes:
+      label: What makes this project delusional?
+      description: Tell us what makes its scope, idea, or approach unusually ambitious.
+    validations:
+      required: true
+  - type: textarea
+    id: ai
+    attributes:
+      label: How was AI used to build it?
+      description: Share what you know about AI's role in development, with links to public context if available.
+    validations:
+      required: true
+  - type: textarea
+    id: demo
+    attributes:
+      label: Screenshots, demos, or build logs
+      description: Optional links or attachments that help people understand the project.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that this project is not already listed or suggested.
+          required: true
+        - label: The project is real and has something publicly accessible to explore.
+          required: true
