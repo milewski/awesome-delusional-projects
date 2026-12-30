@@ -40,7 +40,7 @@ The scope is deliberately broad: operating systems, robotics, hardware, virtual 
 
 ### Music and audio
 
-- [Couch Drum Kit](https://x.com/javpixel_art/status/2138019181140320747) - Jav turned a couch and cushions into a nine-zone drum kit that uses computer vision and audio transient detection to trigger samples based on how hard each hit lands.
+- [Couch Drum Kit](https://x.com/javpixel_art/status/2138019181140320747) - A couch and cushions turned into a drum kit that detects hits with video and audio.
 
 <!-- As the collection grows, add categories for robotics and hardware, game engines and virtual worlds, experimental interfaces, simulations, autonomous systems, developer tools, and other unusual projects. -->
 
