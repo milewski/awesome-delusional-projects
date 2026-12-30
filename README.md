@@ -38,9 +38,9 @@ The scope is deliberately broad: operating systems, robotics, hardware, virtual 
 
 - [Nooken](https://nooken.dev/) - A desktop environment that blurs the line between your everyday computer and an interactive 3D world, bridging applications, files, and coding agents into the environment.
 
-### Game engines and simulations
+### Music and audio
 
-- [Talos Engine](https://talosengine.ai/) - A game engine written in Rust and designed around AI coding agents that can build, playtest, and fix games. ([Launch post](https://x.com/SeanPinnock/status/2132888284900606079))
+- [Couch Drum Kit](https://x.com/javpixel_art/status/2138019181140320747?R5=_RGdwm6BsRBeyyRSlmM&s=19) - Jav turned a couch and cushions into a nine-zone drum kit that uses computer vision and audio transient detection to trigger samples based on how hard each hit lands.
 
 <!-- As the collection grows, add categories for robotics and hardware, game engines and virtual worlds, experimental interfaces, simulations, autonomous systems, developer tools, and other unusual projects. -->
 
